@@ -1,3 +1,3 @@
-*Link A
-*Link B
-*Link C
+* Link A
+* Link B
+* Link C
